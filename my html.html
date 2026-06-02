@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Moments</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:#fdf1f5;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    display:flex;
+    gap:25px;
+    align-items:center;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,180px);
+    gap:12px;
+}
+
+.gallery img{
+    width:180px;
+    height:150px;
+    object-fit:cover;
+    border-radius:8px;
+    background:white;
+    padding:5px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.side-card{
+    width:230px;
+    padding:30px 20px;
+    border-radius:20px;
+    background:linear-gradient(to bottom,#ffffff,#ffd6e0);
+    box-shadow:0 0 20px rgba(255,105,180,0.2);
+}
+
+.side-card h1{
+    color:#c64f72;
+    font-size:42px;
+    font-family:cursive;
+    line-height:1;
+    margin-bottom:15px;
+}
+
+.side-card p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:linear-gradient(135deg,#ff4d7d,#d60052);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(214,0,82,0.35);
+    transition:all 0.3s ease;
+    border:none;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(214,0,82,0.45);
+}
+
+.heart{
+    position:fixed;
+    color:pink;
+    font-size:25px;
+    animation:float 6s infinite linear;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="gallery">
+
+<img src="d:\WhatsApp Image 2026-03-22 at 9.02.31 AM.jpeg">
+<img src="d:\WhatsApp Image 2026-03-19 at 5.44.28 AM.jpeg">
+<img src="d:\WhatsApp Image 2026-03-20 at 11.39.11 PM.jpeg">
+<img src="d:\WhatsApp Image 2026-02-13 at 7.05.49 AM.jpeg">
+<img src="d:\WhatsApp Image 2026-02-13 at 6.47.54 AM (1).jpeg">
+<img src="d:\WhatsApp Image 2026-02-13 at 3.19.05 AM.jpeg">
+
+</div>
+
+<div class="side-card">
+<h1>Our<br>Moments</h1>
+
+<p>
+Every picture tells a story of a smile that has
+become forever special to us.
+</p>
+
+<a href="my file.html" class="btn">Read My Heart 💌</a>
+
+</div>
+
+</div>
+
+<div class="heart" style="left:10%">❤</div>
+<div class="heart" style="left:85%">❤</div>
+<div class="heart" style="left:55%">❤</div>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Note</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#fdf0f3;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Georgia, serif;
+}
+
+.container{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.letter{
+    width:700px;
+    min-height:280px;
+    background:
+    repeating-linear-gradient(
+        white,
+        white 28px,
+        #e8e8e8 29px
+    );
+    padding:40px;
+    border-radius:5px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.letter p{
+    font-size:24px;
+    line-height:1.8;
+    color:#444;
+    font-family:cursive;
+}
+
+.side-card{
+    width:180px;
+    padding:25px;
+    text-align:center;
+    border-radius:20px;
+    background:white;
+    box-shadow:0 5px 15px rgba(255,105,180,0.15);
+}
+
+.side-card h1{
+    color:#c24a69;
+    font-size:28px;
+    line-height:1.1;
+    margin-bottom:20px;
+    font-family:cursive;
+}
+
+.side-card p{
+    color:#777;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 18px;
+    background:linear-gradient(to right,#ff4f7a,#d60052);
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:bold;
+    box-shadow:0 5px 15px rgba(255,0,90,0.3);
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.heart{
+    position:fixed;
+    color:pink;
+    font-size:25px;
+    opacity:.6;
+}
+
+.h1{bottom:20px;left:15%;}
+.h2{bottom:50px;right:10%;}
+.h3{top:80px;right:5%;}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="letter">
+        <p>
+            My Dearest [Her Name],<br><br>
+
+            Words aren't enough to tell you how much I love you.
+            You are the best thing that ever happened to me.
+
+            Thank you for your smile, your kindness,
+            and your love.<br><br>
+
+            Yours forever,<br>
+            [Your Name] ❤️
+        </p>
+    </div>
+
+    <div class="side-card">
+        <h1>
+            A<br>
+            Love<br>
+            Note
+        </h1>
+
+        <p>
+            A few words from the bottom of my heart.
+        </p>
+
+        <a href="#" class="btn">
+            Wait! A Surprise!
+        </a>
+    </div>
+
+</div>
+
+<div class="heart h1">❤</div>
+<div class="heart h2">❤</div>
+<div class="heart h3">❤</div>
+
+</body>
+</html>
